@@ -172,7 +172,7 @@ footer .word{font-size:13px}
 header.menu-open .menu-icon i:nth-child(1){transform:translateY(5px) rotate(45deg)}
 header.menu-open .menu-icon i:nth-child(2){opacity:0}
 header.menu-open .menu-icon i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
-@media (max-width:1180px){
+@media (max-width:1240px){
   .menu-btn{display:inline-flex}
   .nav nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--ink);border-bottom:1px solid #263029;box-shadow:0 12px 24px rgba(0,0,0,.25)}
   header.menu-open .nav nav{display:block}
