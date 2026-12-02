@@ -222,3 +222,11 @@ header.menu-open .menu-icon i:nth-child(3){transform:translateY(-5px) rotate(-45
 
 .video{max-width:900px;margin:0 auto;border-radius:14px;overflow:hidden;background:#111;box-shadow:0 12px 36px rgba(0,0,0,.18)}
 .video video{display:block;width:100%;height:auto}
+.deal-intro{max-width:760px;margin:0 0 28px}
+.deal-intro p{margin:0 0 12px;font-size:17px;line-height:1.6}
+.deal-intro a{font-weight:600}
+.lyrics{max-width:900px;margin:22px auto 0;border:1px solid #d5dbd7;border-radius:12px;padding:14px 20px;background:#fff}
+.lyrics summary{cursor:pointer;font-weight:600}
+.lyrics-body{columns:2 300px;column-gap:40px;margin-top:14px}
+.lyrics-body h4{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#5f6f68;margin:0 0 4px;break-after:avoid}
+.lyrics-body p{margin:0 0 16px;font-size:15px;line-height:1.55;break-inside:avoid}
