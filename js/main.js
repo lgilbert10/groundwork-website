@@ -27,7 +27,11 @@ if(location.hash==='#members'){openMembers();}
     dlg.querySelector('#profile-name').textContent=name;
     dlg.querySelector('.profile-role').textContent=(card.querySelector('.role')||{}).textContent||'';
     var ph=dlg.querySelector('.profile-ph'); ph.innerHTML=card.querySelector('.ph').innerHTML;
-    var bio=dlg.querySelector('.profile-bio'); bio.textContent=info.bio||''; bio.hidden=!info.bio;
+    var bio=dlg.querySelector('.profile-bio'); bio.innerHTML='';
+    [['Background',info.bg],['I care about',info.care]].forEach(function(r){ if(!r[1])return;
+      var p=document.createElement('p'), b=document.createElement('strong'); b.textContent=r[0]+': ';
+      p.appendChild(b); p.appendChild(document.createTextNode(r[1])); bio.appendChild(p); });
+    bio.hidden=!bio.childNodes.length;
     var li=dlg.querySelector('.profile-li'); if(info.li){li.href=info.li;li.hidden=false;}else{li.hidden=true;li.removeAttribute('href');}
     dlg.showModal();
   }

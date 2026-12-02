@@ -215,5 +215,7 @@ header.menu-open .menu-icon i:nth-child(3){transform:translateY(-5px) rotate(-45
 .profile h3{font-size:22px}
 .profile-role{color:#5b605d;font-size:15px;margin-top:4px}
 .profile-bio{margin-top:18px;font-size:16px;line-height:1.55}
+.profile-bio p{margin:0 0 10px}
+.profile-bio strong{font-weight:600}
 .profile-li{margin-top:20px}
 .profile [hidden]{display:none!important}
