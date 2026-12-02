@@ -12,14 +12,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=1795201205">
+<link rel="stylesheet" href="css/style.css?v=20261202">
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
     <a class="logo" href="#top" aria-label="Groundwork home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="word">GROUNDWORK</span></a>
-    <nav aria-label="Sections">
+    <nav id="site-menu" aria-label="Sections">
       <ul>
         <li><a href="#how">How we work</a></li>
         <li><a href="#what">What we do</a></li>
@@ -29,7 +29,10 @@
         <li><a href="#support">Support us</a></li>
       </ul>
     </nav>
-    <a class="btn btn-lime" href="#join">Join us</a>
+    <div class="nav-actions">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu"><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">Menu</span></button>
+      <a class="btn btn-lime" href="#join">Join us</a>
+    </div>
   </div>
 </header>
 
@@ -225,6 +228,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=1795201159" defer></script>
+<script src="js/main.js?v=20261202" defer></script>
 </body>
 </html>
