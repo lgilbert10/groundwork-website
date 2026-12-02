@@ -26,7 +26,9 @@ if(location.hash==='#members'){openMembers();}
     var name=card.querySelector('h3').textContent.trim(), info=data[name]||{};
     dlg.querySelector('#profile-name').textContent=name;
     dlg.querySelector('.profile-role').textContent=(card.querySelector('.role')||{}).textContent||'';
-    var ph=dlg.querySelector('.profile-ph'); ph.innerHTML=card.querySelector('.ph').innerHTML;
+    var ph=dlg.querySelector('.profile-ph'), src=card.querySelector('.ph img'); ph.innerHTML='';
+    if(src){var im=new Image(88,88); im.src=src.currentSrc||src.src; im.alt=src.alt||name; im.decoding='async'; ph.appendChild(im);}
+    else{ph.textContent=card.querySelector('.ph').textContent;}
     var bio=dlg.querySelector('.profile-bio'); bio.innerHTML='';
     [['Background',info.bg],['I care about',info.care]].forEach(function(r){ if(!r[1])return;
       var p=document.createElement('p'), b=document.createElement('strong'); b.textContent=r[0]+': ';
