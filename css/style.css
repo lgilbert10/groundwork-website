@@ -233,12 +233,12 @@ header.menu-open .menu-icon i:nth-child(3){transform:translateY(-5px) rotate(-45
 
 /* Community page accents, from Rob Foster's The Groundwork Deal */
 :root{--rg:#7ECB94;--rb:#7FB3DD;--ra:#E0B65C;--rp:#B39DDB}
-.blocks{display:flex;gap:10px;align-items:flex-end;margin-top:38px;max-width:560px}
+.blocks{display:flex;gap:10px;align-items:flex-end;margin-top:60px;max-width:560px;position:relative}
 .blocks span{flex:1;height:16px;border-radius:5px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
 .blocks span:nth-child(4n+1){background:var(--rg)}.blocks span:nth-child(4n+2){background:var(--rb)}
 .blocks span:nth-child(4n+3){background:var(--ra)}.blocks span:nth-child(4n+4){background:var(--rp)}
-.blocks .sprout{flex:none;width:0;height:16px;position:relative;box-shadow:none;background:none!important}
-.blocks .sprout svg{position:absolute;left:-17px;bottom:8px;width:34px;height:46px}
+.blocks .sprout{position:absolute;left:50%;bottom:15px;width:34px;height:46px;transform:translateX(-50%);box-shadow:none;background:none!important;border-radius:0}
+.blocks .sprout svg{display:block;width:34px;height:46px}
 .guides li{border-top:3px solid var(--rg)}
 .guides li:nth-child(4n+2){border-top-color:var(--rb)}.guides li:nth-child(4n+3){border-top-color:var(--ra)}.guides li:nth-child(4n+4){border-top-color:var(--rp)}
 .guides li:nth-child(4n+1)::before{color:var(--rg)}.guides li:nth-child(4n+2)::before{color:var(--rb)}.guides li:nth-child(4n+3)::before{color:var(--ra)}.guides li:nth-child(4n+4)::before{color:var(--rp)}
