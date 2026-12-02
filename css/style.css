@@ -230,3 +230,17 @@ header.menu-open .menu-icon i:nth-child(3){transform:translateY(-5px) rotate(-45
 .lyrics-body{columns:2 300px;column-gap:40px;margin-top:14px}
 .lyrics-body h4{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#5f6f68;margin:0 0 4px;break-after:avoid}
 .lyrics-body p{margin:0 0 16px;font-size:15px;line-height:1.55;break-inside:avoid}
+
+/* Community page accents, from Rob Foster's The Groundwork Deal */
+:root{--rg:#7ECB94;--rb:#7FB3DD;--ra:#E0B65C;--rp:#B39DDB}
+.blocks{display:flex;gap:10px;align-items:flex-end;margin-top:38px;max-width:560px}
+.blocks span{flex:1;height:16px;border-radius:5px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.blocks span:nth-child(4n+1){background:var(--rg)}.blocks span:nth-child(4n+2){background:var(--rb)}
+.blocks span:nth-child(4n+3){background:var(--ra)}.blocks span:nth-child(4n+4){background:var(--rp)}
+.blocks .sprout{flex:none;width:0;height:16px;position:relative;box-shadow:none;background:none!important}
+.blocks .sprout svg{position:absolute;left:-17px;bottom:8px;width:34px;height:46px}
+.guides li{border-top:3px solid var(--rg)}
+.guides li:nth-child(4n+2){border-top-color:var(--rb)}.guides li:nth-child(4n+3){border-top-color:var(--ra)}.guides li:nth-child(4n+4){border-top-color:var(--rp)}
+.guides li:nth-child(4n+1)::before{color:var(--rg)}.guides li:nth-child(4n+2)::before{color:var(--rb)}.guides li:nth-child(4n+3)::before{color:var(--ra)}.guides li:nth-child(4n+4)::before{color:var(--rp)}
+#channels .card{border-top:4px solid var(--rg)}#channels .card:nth-child(2){border-top-color:var(--rb)}#channels .card:nth-child(3){border-top-color:var(--ra)}#channels .card:nth-child(4){border-top-color:var(--rp)}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:4px 11px;border-radius:999px;border:1.5px solid currentColor;margin-bottom:12px;color:#3f9a5c}
