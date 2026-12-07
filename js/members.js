@@ -15,6 +15,7 @@ window.GW_MEMBERS = {
   "Ben Coleman MP": {li:"https://uk.linkedin.com/in/ben-coleman-facilitate-policy", bg:"MP for Chelsea and Fulham since 2024 and a member of the Health and Social Care Committee.", care:"Getting NHS data infrastructure right, and an informed debate in Parliament."},
   "Dr David Stables": {li:"https://uk.linkedin.com/in/david-stables-b1259b89", bg:"A former GP who co-founded EMIS, and now founder of Endeavour Health, a charity improving healthcare through new forms of health information technology.", care:"Open source that fills the gap between what the NHS needs and what suppliers provide."},
   "Alex Jones": {li:"https://www.linkedin.com/in/alex-jones-public-digital/", bg:"Senior Director, Global Impact at Public Digital, with first-hand experience of building AI teams in government.", care:"Sovereignty: the choices and capacity organisations need to run their own services, and digital public infrastructure."},
+  "Tom Smith": {li:"", bg:"Director of AI at the Ministry of Housing, Communities and Local Government.", care:"Using data to better understand and tackle public issues, and collaborating to make things better."},
   /* REVIEW JAN 2027: department not named in bg, at Laura's request (LinkedIn added 2 Dec). */
   "Catherine Hutchinson": {li:"https://www.linkedin.com/in/catherine-hutchinson-54273b252/", bg:"Chief Scientific Adviser and an expert in social research and evaluation.", care:"Linking and using data well, so that it leads to better decisions."},
 
