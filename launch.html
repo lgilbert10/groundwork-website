@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch evening: register your interest | Groundwork</title>
+<meta name="description" content="Register your interest in the private launch of Groundwork, 13 January 2027, House of Lords.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#121814">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=20261210a">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="Groundwork home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="word">GROUNDWORK</span></a>
+    <nav id="site-menu" aria-label="Sections">
+      <ul>
+        <li><a href="index.html#how">How we work</a></li>
+        <li><a href="index.html#what">What we do</a></li>
+        <li><a href="index.html#sessions">Sessions</a></li>
+        <li><a href="launch.html" aria-current="page">Launch</a></li>
+        <li><a href="index.html#board">Steering group</a></li>
+        <li><a href="index.html#members">Founding members</a></li>
+        <li><a href="index.html#support">Support us</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="https://github.com/lgilbert10/groundwork-website" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu"><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">Menu</span></button>
+      <a class="btn btn-lime" href="index.html#join">Join us</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="kicker">Private launch</div>
+      <h1 class="community-title">Launch evening, <span>13 January 2027.</span></h1>
+      <p class="lede">Join us for the private launch of Groundwork at the House of Lords: meet the community, see what is already being built, and help choose the problems we take on first. Places are limited, so please register your interest.</p>
+    </div>
+  </div>
+
+  <section id="register">
+    <div class="wrap launch-grid">
+      <div>
+        <h2>The evening</h2>
+        <dl class="launch-facts">
+          <div><dt>Date</dt><dd>Wednesday 13 January 2027</dd></div>
+          <div><dt>Time</dt><dd>6.30pm to 8.30pm</dd></div>
+          <div><dt>Place</dt><dd>House of Lords, Westminster, London</dd></div>
+        </dl>
+        <p>Places are by invitation. Registering your interest does not guarantee a place, but we will be in touch either way. If we can offer you a place, we will send a personal invitation with entry details. You will need it, with photo ID, to get through security.</p>
+      </div>
+      <div>
+        <h2>Register your interest</h2>
+        <form id="interest" class="launch-form" novalidate>
+          <label>Full name<input type="text" name="name" autocomplete="name" required></label>
+          <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          <label>Organisation<input type="text" name="org" autocomplete="organization"></label>
+          <label>Role<input type="text" name="role" autocomplete="organization-title"></label>
+          <label>Why you would like to come <span class="hint">Optional. One or two sentences is plenty.</span><textarea name="why" maxlength="500"></textarea></label>
+          <label class="check"><input type="checkbox" name="consent" required><span>I agree to Groundwork using these details to consider my interest and contact me about the launch, as set out in the privacy notice below.</span></label>
+          <div><button class="btn btn-lime" type="submit">Register my interest</button></div>
+          <p class="form-msg" id="form-msg" role="status"></p>
+        </form>
+        <p class="hint">Pressing the button opens an email to <a href="mailto:info@groundworkuk.tech">info@groundworkuk.tech</a> with your details filled in. Please press send. If nothing opens, email us directly with the same details.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy" class="privacy">
+    <div class="wrap">
+      <h2>Privacy notice</h2>
+      <div class="privacy-body">
+        <p><b>Who we are.</b> Groundwork is an independent, open-source community for public sector data and AI, chaired by Dr Laura Gilbert CBE and hosted by Emrys Health. Contact us about your data at <a href="mailto:info@groundworkuk.tech">info@groundworkuk.tech</a>.</p>
+        <p><b>What we collect.</b> The details you send us: your name, email address, organisation, role and anything you choose to tell us about why you would like to come.</p>
+        <p><b>Why we use it.</b> To consider your interest, to invite you if a place is available, and to send you entry details. If you are invited, we may share your name with the House of Lords so you can be admitted. We use your details on the basis of your consent, which you can withdraw at any time by emailing us.</p>
+        <p><b>What we do not do.</b> We do not sell your details, pass them to sponsors or use them for marketing. We will not add you to our mailing list unless you ask us to.</p>
+        <p><b>How long we keep it.</b> We delete your registration within three months after the launch, unless you ask to join the Groundwork community.</p>
+        <p><b>Your rights.</b> You can ask to see, correct or delete the details we hold about you, or withdraw your consent, by emailing us. If you are unhappy with how we have handled your data, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+(function(){
+  var f=document.getElementById('interest'),m=document.getElementById('form-msg');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(f),name=(d.get('name')||'').trim(),email=(d.get('email')||'').trim();
+    if(!name||!/^\S+@\S+\.\S+$/.test(email)){m.textContent='Please add your full name and a working email address.';return}
+    if(!d.get('consent')){m.textContent='Please tick the box to agree to the privacy notice.';return}
+    var body=['Name: '+name,'Email: '+email,'Organisation: '+(d.get('org')||''),'Role: '+(d.get('role')||''),'Why I would like to come: '+(d.get('why')||''),'','I agree to Groundwork using these details as set out in the privacy notice at groundworkuk.tech/launch.html.'].join('\n');
+    window.location.href='mailto:info@groundworkuk.tech?subject='+encodeURIComponent('Launch evening: registering interest, '+name)+'&body='+encodeURIComponent(body);
+    m.textContent='Your email app should now open with your details filled in. Please press send.';
+  });
+})();
+</script>
+
+<footer>
+  <div class="wrap row">
+    <a class="logo" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="word">GROUNDWORK</span></a>
+    <span>groundworkuk.tech · info@groundworkuk.tech · <a href="https://github.com/lgilbert10/groundwork-website" style="color:inherit">We work in the open on GitHub</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js?v=20261202" defer></script>
+</body>
+</html>
