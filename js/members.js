@@ -43,7 +43,7 @@ window.GW_MEMBERS = {
   "Daniel Ortega Nieto": {li:"https://www.linkedin.com/in/ACoAAACtn9ABtpureH1bjpBMiggNkscT82VNSSk", bg:"Program Manager for GovTech and Public Sector Innovation at the World Bank.", care:"Better procurement, and an open repository for data analytics and AI in public finance management."},
   "Martin Paver": {li:"https://www.linkedin.com/in/martin-paver-51288423/", bg:"Founder and Chair of Projecting Success and CEO of Project Cognition. Led a $1bn infrastructure project, founded the project data analytics community in 2017, and has run 27 community hackathons.", care:"Adoption, which he sees as the real challenge, more than solving the problem itself."},
   "Nishant Prateek": {li:"https://www.linkedin.com/in/nprateek/", bg:"Applied AI Lead at Citi; joins as a builder and reviewer of AI designs and supplier choices.", care:"Working out what 'agent-ready' public services should look like."},
-  "Syed Rafice": {li:"", bg:"CTO at Snowflake, which supports Groundwork's first phase.", care:""},
+  "Syed Rafice": {li:"", bg:"Field CTO for Government at Snowflake, which supports Groundwork's first phase.", care:""},
   "Dr Vinoy Ramachandran": {li:"", bg:"Head of Next Generation Sequencing and Bioinformatics at the MHRA.", care:""},
   "Felix Reilly": {li:"https://www.linkedin.com/in/felixreilly/", bg:"Project Lead for Planning AI across MHCLG, i.AI and No 10, including Extract, now rolled out to every local authority in England.", care:""},
   "Steve Smallbones": {li:"", bg:"Chief Engineer for UK Government in the Office of the CTO, leading engineering standards and the cross-government engineering community.", care:""},
