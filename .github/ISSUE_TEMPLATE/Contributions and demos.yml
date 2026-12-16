@@ -1,0 +1,106 @@
+name: Contributions/Demo ideas
+description: Suggest an open-source data or AI demo for a Groundwork session (about 150 words in total)
+title: "[Demo idea]: "
+labels: ["demo-idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a demo. We get a lot of these, so please **keep to about 150 words in total**: one or two sentences per box. If we want more, we will ask.
+
+        **This issue will be public.** Do not include personal data, sensitive information or details of a live procurement. To submit privately, use the "Suggest a demo privately" form instead.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 1. The problem 
+      description: What is the problem and who does it affect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: 2. The solution 
+      description: What is it? Link to the code if you can.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reuse
+    attributes:
+      label: 4. Build once, use everywhere ?
+      description: Who else could reuse it, and what would they need to do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: demo
+    attributes:
+      label: 5. The demo 
+      description: Could you do a demo?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: open
+    attributes:
+      label: Is the solution open source?
+      options:
+        - "Yes, fully"
+        - "Partly"
+        - "Not yet, but it could be"
+        - "No"
+        - "Not sure"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: presenter
+    attributes:
+      label: Could you present it?
+      options:
+        - "Yes, I could present it"
+        - "I know someone who could"
+        - "No, I am just suggesting it"
+    validations:
+      required: true
+
+  - type: checkboxes
+
+  - type: input
+    id: name
+    attributes:
+      label: Your name and organisation
+      description: This will be public. You join as yourself, so your organisation is optional.
+      placeholder: "Jane Smith, Anytown Council"
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: How can we contact you? (optional)
+      description: This will be public, so we suggest a LinkedIn profile or work email rather than a personal one. We will also reply to you in the comments on this page.
+      placeholder: "linkedin.com/in/janesmith"
+    validations:
+      required: false
+
+  - type: input
+    id: contact
+    attributes:
+      label: How can we contact you? (optional)
+      description: This will be public, so we suggest a LinkedIn profile or work email rather than a personal one. We will also reply to you in the comments on this page.
+      placeholder: "linkedin.com/in/janesmith"
+    validations:
+      required: false
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: My pitch is about 150 words or fewer
+          required: true
+        - label: It contains no personal data or sensitive information
+          required: true
+        - label: This is not a sales pitch
+          required: true
