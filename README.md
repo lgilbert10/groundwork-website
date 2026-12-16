@@ -30,6 +30,32 @@ Members take part as individuals, not as representatives of their employer. Orga
 ## How the website is published
 
 The site is plain HTML, CSS and JavaScript, with no build step. It is hosted by IONOS using Deploy Now: every change to the `main` branch updates the live site automatically.
+## Contribute and idea or share a demo
+
+Know an open-source tool or approach that already helps the UK public sector with data or AI? Tell us. You do not need to be a member, or a developer.
+
+### In public (the default)
+
+We are open by default, so we prefer ideas in public: others can add evidence, say they have the same problem, or offer to help.
+
+1. Go to the [Issues tab](https://github.com/lgilbert10/groundwork-website/issues) and select **New issue**, then **Demo idea**.
+2. Fill in the short form and select **Create**.
+
+You will need a free GitHub account. Do not include personal data, sensitive information or details of a live procurement.
+
+### In private
+
+If your idea is not ready to share (for example, your organisation has not cleared it, or it touches a live procurement), use our **[private demo form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=SVW35-evSUu7n2qR-QgDRp-osWze_6FJqQfnmGCPoVBUQ0hKTjhFTzAxNEpTVVY0WEtLTFRLUUpOOS4u)**. It asks the same five questions as below. Only the organising team will see your answers, and we will not publish your idea or your name without your agreement.
+
+### How to write your pitch
+
+We expect a lot of ideas, so please **keep to about 150 words in total**. If we want more, we will ask.
+
+Add a title, a strong pitch starts with the problem, not the technology; shows evidence of use, even small; says what is and is not open source; and pitches the idea, not a company.
+
+### What happens next
+
+We review new ideas regularly and label them so you can see progress: `demo-idea` (received), `shortlisted` (we will be in touch), `scheduled` (booked for a session) or `not-now` (not right for the current programme). Add a 👍 or a comment to any idea you have the same problem with; it helps us decide what comes first. We cannot schedule every idea, but we read them all.
 
 ## Licence
 
